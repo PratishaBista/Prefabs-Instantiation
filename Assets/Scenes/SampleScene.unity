@@ -134,6 +134,7 @@ GameObject:
   - component: {fileID: 220749719}
   - component: {fileID: 220749720}
   - component: {fileID: 220749721}
+  - component: {fileID: 220749722}
   m_Layer: 0
   m_Name: GameObject
   m_TagString: Untagged
@@ -184,6 +185,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Prefab: {fileID: 1639353139803744237, guid: 902c9b22dd185af46a69bdbf7f19d353, type: 3}
+--- !u!114 &220749722
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 220749718}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b13bc0ea9477f64caaa2e51b37eb933, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sphere: {fileID: 7679434100136484797, guid: 211823b84010fa440983eddc6cb6d8d9, type: 3}
 --- !u!1 &963194225
 GameObject:
   m_ObjectHideFlags: 0
